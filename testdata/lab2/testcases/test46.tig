@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 /* valid rec comparisons */
 let 
 	type rectype = {name:string, id:int}
@@ -6,3 +7,13 @@ in
 	b = nil;
 	b <> nil
 end
+=======
+/* valid rec comparisons */
+let 
+	type rectype = {name:string, id:int}
+	var b:rectype := nil
+in
+	b = nil;
+	b <> nil
+end
+>>>>>>> lab1

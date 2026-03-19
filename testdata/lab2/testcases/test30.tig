@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 /* synonyms are fine */
 
 let 
@@ -8,3 +9,15 @@ let
 in
 		arr1[2]
 end
+=======
+/* synonyms are fine */
+
+let 
+		type a = array of int
+		type b = a
+
+		var arr1:a := b [10] of 0
+in
+		arr1[2]
+end
+>>>>>>> lab1

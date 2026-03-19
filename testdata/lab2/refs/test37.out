@@ -1,3 +1,4 @@
+<<<<<<< HEAD
        LET  140
        VAR  145
         ID  149 a
@@ -10,3 +11,17 @@
         IN  170
        INT  174 0
        END  176
+=======
+       LET  140
+       VAR  145
+        ID  149 a
+    ASSIGN  151
+       INT  154 0
+       VAR  157
+        ID  161 a
+    ASSIGN  163
+    STRING  166  
+        IN  170
+       INT  174 0
+       END  176
+>>>>>>> lab1

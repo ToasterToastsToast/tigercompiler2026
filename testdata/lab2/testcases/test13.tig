@@ -1,3 +1,9 @@
+<<<<<<< HEAD
 /* error: comparison of incompatible types */
 
 3 > "df"
+=======
+/* error: comparison of incompatible types */
+
+3 > "df"
+>>>>>>> lab1

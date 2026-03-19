@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 /* error : type mismatch */
 
 let 
@@ -7,3 +8,14 @@ in
 	rec1.name := 3;
 	rec1.id := "" 
 end
+=======
+/* error : type mismatch */
+
+let 
+	type rectype = {name:string , id:int}
+	var rec1 := rectype {name="aname", id=0}
+in
+	rec1.name := 3;
+	rec1.id := "" 
+end
+>>>>>>> lab1

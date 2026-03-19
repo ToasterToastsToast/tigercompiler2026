@@ -1,3 +1,9 @@
+<<<<<<< HEAD
 /* error : integer required */
 
 3 + "var"
+=======
+/* error : integer required */
+
+3 + "var"
+>>>>>>> lab1

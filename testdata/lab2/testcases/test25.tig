@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 /* error : variable not record */
 let 
 	var d:=0
@@ -5,3 +6,12 @@ in
 	d.f 
 end
 
+=======
+/* error : variable not record */
+let 
+	var d:=0
+in
+	d.f 
+end
+
+>>>>>>> lab1

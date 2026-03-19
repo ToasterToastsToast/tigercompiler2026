@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 /* local types hide global */
 let
 	type a = int
@@ -8,3 +9,15 @@ in
 		0
 	end
 end
+=======
+/* local types hide global */
+let
+	type a = int
+in
+	let
+		type a = string
+	in
+		0
+	end
+end
+>>>>>>> lab1

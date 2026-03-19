@@ -1,3 +1,9 @@
+<<<<<<< HEAD
 /* error : if-then returns non unit */
 
 if 20 then 3
+=======
+/* error : if-then returns non unit */
+
+if 20 then 3
+>>>>>>> lab1

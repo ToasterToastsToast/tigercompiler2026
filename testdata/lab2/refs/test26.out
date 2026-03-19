@@ -1,3 +1,9 @@
+<<<<<<< HEAD
        INT   33 3
       PLUS   35
     STRING   37 var
+=======
+       INT   33 3
+      PLUS   35
+    STRING   37 var
+>>>>>>> lab1

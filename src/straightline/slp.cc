@@ -1,35 +1,43 @@
 #include "straightline/slp.h"
 
+#include <algorithm>
 #include <iostream>
-
 namespace A {
 int A::CompoundStm::MaxArgs() const {
   // TODO: put your code here (lab1).
-
+  return (stm1->MaxArgs() > stm2->MaxArgs()) ? stm1->MaxArgs()
+                                             : stm2->MaxArgs();
 }
 
 Table *A::CompoundStm::Interp(Table *t) const {
   // TODO: put your code here (lab1).
+  Table *t1 = stm1->Interp(t);
+  Table *t2 = stm2->Interp(t1);
+  return t2;
 }
 
 int A::AssignStm::MaxArgs() const {
   // TODO: put your code here (lab1).
-
+  return exp->MaxArgs();
 }
 
 Table *A::AssignStm::Interp(Table *t) const {
   // TODO: put your code here (lab1).
-
+  IntAndTable *res = exp->InterpExp(t);
+  Table *t1 = res->t->Update(id, res->i);
+  return t1;
 }
 
 int A::PrintStm::MaxArgs() const {
   // TODO: put your code here (lab1).
-
+  return (exps->NumExps() > exps->MaxArgs()) ? exps->NumExps()
+                                             : exps->MaxArgs();
 }
 
 Table *A::PrintStm::Interp(Table *t) const {
   // TODO: put your code here (lab1).
-  
+  IntAndTable *res = exps->Interp(t);
+  return res->t;
 }
 
 int IdExp::MaxArgs() const {

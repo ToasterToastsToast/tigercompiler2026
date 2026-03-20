@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 /* valid nil initialization and assignment */
 let 
 
@@ -10,16 +9,3 @@ in
 	b := nil
 
 end
-=======
-/* valid nil initialization and assignment */
-let 
-
-	type rectype = {name:string, id:int}
-	var b:rectype := nil
-
-in
-
-	b := nil
-
-end
->>>>>>> lab1

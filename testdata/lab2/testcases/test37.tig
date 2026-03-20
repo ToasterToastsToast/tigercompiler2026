@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 /* redeclaration of variable; this is legal, there are two different
    variables with the same name.  The second one hides the first.  */
 let
@@ -7,13 +6,3 @@ let
 in
 	0
 end
-=======
-/* redeclaration of variable; this is legal, there are two different
-   variables with the same name.  The second one hides the first.  */
-let
-	var a := 0
-	var a := " "
-in
-	0
-end
->>>>>>> lab1

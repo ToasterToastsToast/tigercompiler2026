@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 /* initialize with unit and causing type mismatch in addition */
 
 let 
@@ -6,12 +5,3 @@ let
 in
 	a + 3
 end
-=======
-/* initialize with unit and causing type mismatch in addition */
-
-let 
-	var a := ()
-in
-	a + 3
-end
->>>>>>> lab1

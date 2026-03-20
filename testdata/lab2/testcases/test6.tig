@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 /* define valid mutually recursive procedures */
 let
 
@@ -12,18 +11,3 @@ in
 	do_nothing1(0, "str2")
 end
 
-=======
-/* define valid mutually recursive procedures */
-let
-
-function do_nothing1(a: int, b: string)=
-		do_nothing2(a+1)
-
-function do_nothing2(d: int) =
-		do_nothing1(d, "str")
-
-in
-	do_nothing1(0, "str2")
-end
-
->>>>>>> lab1

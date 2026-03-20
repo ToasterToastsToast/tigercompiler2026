@@ -1,0 +1,743 @@
+bash scripts/grade.sh lab2
+========== Lab2 Test ==========
+1,17d0
+< /home/stu/tiger-compiler-26sp/testdata/lab2/testcases/merge.tig:3.11: illegal token
+< /home/stu/tiger-compiler-26sp/testdata/lab2/testcases/merge.tig:6.34: illegal token
+< /home/stu/tiger-compiler-26sp/testdata/lab2/testcases/merge.tig:8.41: illegal token
+< /home/stu/tiger-compiler-26sp/testdata/lab2/testcases/merge.tig:10.24: illegal token
+< /home/stu/tiger-compiler-26sp/testdata/lab2/testcases/merge.tig:11.20: illegal token
+< /home/stu/tiger-compiler-26sp/testdata/lab2/testcases/merge.tig:11.34: illegal token
+< /home/stu/tiger-compiler-26sp/testdata/lab2/testcases/merge.tig:20.12: illegal token
+< /home/stu/tiger-compiler-26sp/testdata/lab2/testcases/merge.tig:22.29: illegal token
+< /home/stu/tiger-compiler-26sp/testdata/lab2/testcases/merge.tig:23.27: illegal token
+< /home/stu/tiger-compiler-26sp/testdata/lab2/testcases/merge.tig:26.25: illegal token
+< /home/stu/tiger-compiler-26sp/testdata/lab2/testcases/merge.tig:26.32: illegal token
+< /home/stu/tiger-compiler-26sp/testdata/lab2/testcases/merge.tig:30.42: illegal token
+< /home/stu/tiger-compiler-26sp/testdata/lab2/testcases/merge.tig:31.8: illegal token
+< /home/stu/tiger-compiler-26sp/testdata/lab2/testcases/merge.tig:32.13: illegal token
+< /home/stu/tiger-compiler-26sp/testdata/lab2/testcases/merge.tig:34.22: illegal token
+< /home/stu/tiger-compiler-26sp/testdata/lab2/testcases/merge.tig:34.35: illegal token
+< /home/stu/tiger-compiler-26sp/testdata/lab2/testcases/merge.tig:35.22: illegal token
+20a4
+>         EQ   17
+40a25
+>         EQ   90
+54a40
+>         EQ  148
+62,94c48,86
+<     STRING  174 (null)
+<     RPAREN  176
+<        AND  178
+<         ID  180 ord
+<     LPAREN  183
+<         ID  184 buffer
+<     RPAREN  190
+<         LE  191
+<         ID  193 ord
+<     LPAREN  196
+<     STRING  199 (null)
+<     RPAREN  201
+<   FUNCTION  208
+<         ID  217 skipto
+<     LPAREN  223
+<     RPAREN  224
+<      WHILE  235
+<         ID  241 buffer
+<     STRING  250 (null)
+<         OR  253
+<         ID  255 buffer
+<     STRING  265 (null)
+<         DO  277
+<         ID  280 buffer
+<     ASSIGN  287
+<         ID  290 getchar
+<     LPAREN  297
+<     RPAREN  298
+<         IN  302
+<         ID  305 skipto
+<     LPAREN  311
+<     RPAREN  312
+<  SEMICOLON  313
+---
+>     STRING  172 0
+>     RPAREN  175
+>        AND  177
+>         ID  179 ord
+>     LPAREN  182
+>         ID  183 buffer
+>     RPAREN  189
+>         LE  190
+>         ID  192 ord
+>     LPAREN  195
+>     STRING  196 9
+>     RPAREN  199
+>   FUNCTION  206
+>         ID  215 skipto
+>     LPAREN  221
+>     RPAREN  222
+>         EQ  224
+>      WHILE  233
+>         ID  239 buffer
+>         EQ  245
+>     STRING  246  
+>         OR  250
+>         ID  252 buffer
+>         EQ  258
+>     STRING  259 
+> 
+>         DO  273
+>         ID  276 buffer
+>     ASSIGN  283
+>         ID  286 getchar
+>     LPAREN  293
+>     RPAREN  294
+>         IN  298
+>         ID  301 skipto
+>     LPAREN  307
+>     RPAREN  308
+>  SEMICOLON  309
+>         ID  316 any
+>        DOT  319
+96,314c88,315
+<        DOT  323
+<         ID  324 any
+<     ASSIGN  328
+<         ID  331 isdigit
+<     LPAREN  338
+<         ID  339 buffer
+<     RPAREN  345
+<  SEMICOLON  346
+<      WHILE  353
+<         ID  359 isdigit
+<     LPAREN  366
+<         ID  367 buffer
+<     RPAREN  373
+<         DO  382
+<     LPAREN  385
+<         ID  386 i
+<     ASSIGN  388
+<         ID  391 i
+<      TIMES  392
+<        INT  393 10
+<       PLUS  395
+<         ID  396 ord
+<     LPAREN  399
+<         ID  400 buffer
+<     RPAREN  406
+<      MINUS  407
+<         ID  408 ord
+<     LPAREN  411
+<     STRING  414 (null)
+<     RPAREN  416
+<  SEMICOLON  417
+<         ID  419 buffer
+<     ASSIGN  426
+<         ID  429 getchar
+<     LPAREN  436
+<     RPAREN  437
+<     RPAREN  438
+<  SEMICOLON  439
+<         ID  446 i
+<        END  449
+<       TYPE  455
+<         ID  460 list
+<     LBRACE  467
+<         ID  468 first
+<      COLON  473
+<         ID  475 int
+<      COMMA  478
+<         ID  480 rest
+<      COLON  484
+<         ID  486 list
+<     RBRACE  490
+<   FUNCTION  494
+<         ID  503 readlist
+<     LPAREN  511
+<     RPAREN  512
+<      COLON  514
+<         ID  516 list
+<        LET  527
+<        VAR  531
+<         ID  535 any
+<     ASSIGN  539
+<         ID  542 any
+<     LBRACE  545
+<         ID  546 any
+<        INT  550 0
+<     RBRACE  551
+<        VAR  561
+<         ID  565 i
+<     ASSIGN  567
+<         ID  570 readint
+<     LPAREN  577
+<         ID  578 any
+<     RPAREN  581
+<         IN  588
+<         IF  591
+<         ID  594 any
+<        DOT  597
+<         ID  598 any
+<       THEN  611
+<         ID  616 list
+<     LBRACE  620
+<         ID  621 first
+<         ID  627 i
+<      COMMA  628
+<         ID  629 rest
+<         ID  634 readlist
+<     LPAREN  642
+<     RPAREN  643
+<     RBRACE  644
+<       ELSE  655
+<        NIL  660
+<        END  668
+<   FUNCTION  674
+<         ID  683 merge
+<     LPAREN  688
+<         ID  689 a
+<      COLON  690
+<         ID  692 list
+<      COMMA  696
+<         ID  698 b
+<      COLON  699
+<         ID  701 list
+<     RPAREN  705
+<      COLON  707
+<         ID  709 list
+<         IF  719
+<         ID  722 a
+<        NIL  724
+<       THEN  728
+<         ID  733 b
+<       ELSE  738
+<         IF  743
+<         ID  746 b
+<        NIL  748
+<       THEN  752
+<         ID  757 a
+<       ELSE  762
+<         IF  767
+<         ID  770 a
+<        DOT  771
+<         ID  772 first
+<         LT  778
+<         ID  780 b
+<        DOT  781
+<         ID  782 first
+<       THEN  795
+<         ID  800 list
+<     LBRACE  804
+<         ID  805 first
+<         ID  811 a
+<        DOT  812
+<         ID  813 first
+<      COMMA  818
+<         ID  819 rest
+<         ID  824 merge
+<     LPAREN  829
+<         ID  830 a
+<        DOT  831
+<         ID  832 rest
+<      COMMA  836
+<         ID  837 b
+<     RPAREN  838
+<     RBRACE  839
+<       ELSE  847
+<         ID  852 list
+<     LBRACE  856
+<         ID  857 first
+<         ID  863 b
+<        DOT  864
+<     /home/stu/tiger-compiler-26sp/testdata/lab2/testcases/merge.tig:35.35: illegal token
+< /home/stu/tiger-compiler-26sp/testdata/lab2/testcases/merge.tig:37.28: illegal token
+< /home/stu/tiger-compiler-26sp/testdata/lab2/testcases/merge.tig:38.25: illegal token
+< /home/stu/tiger-compiler-26sp/testdata/lab2/testcases/merge.tig:45.30: illegal token
+< /home/stu/tiger-compiler-26sp/testdata/lab2/testcases/merge.tig:46.8: illegal token
+<     ID  865 first
+<      COMMA  870
+<         ID  871 rest
+<         ID  876 merge
+<     LPAREN  881
+<         ID  882 a
+<      COMMA  883
+<         ID  884 b
+<        DOT  885
+<         ID  886 rest
+<     RPAREN  890
+<     RBRACE  891
+<   FUNCTION  895
+<         ID  904 printint
+<     LPAREN  912
+<         ID  913 i
+<      COLON  914
+<         ID  916 int
+<     RPAREN  919
+<        LET  925
+<   FUNCTION  929
+<         ID  938 f
+<     LPAREN  939
+<         ID  940 i
+<      COLON  941
+<         ID  942 int
+<     RPAREN  945
+<         IF  949
+<         ID  952 i
+<         GT  953
+<        INT  954 0
+<       THEN  963
+<     LPAREN  968
+<         ID  969 f
+<     LPAREN  970
+<         ID  971 i
+<     DIVIDE  972
+<        INT  973 10
+<     RPAREN  975
+<  SEMICOLON  976
+<         ID  978 print
+<     LPAREN  983
+<         ID  984 chr
+<     LPAREN  987
+<         ID  988 i
+<      MINUS  989
+<         ID  990 i
+<     DIVIDE  991
+<        INT  992 10
+<      TIMES  994
+<        INT  995 10
+<       PLUS  997
+<         ID  998 ord
+<     LPAREN 1001
+<     STRING 1004 (null)
+<     RPAREN 1006
+<     RPAREN 1007
+<     RPAREN 1008
+<     RPAREN 1009
+<         IN 1014
+<         IF 1017
+<         ID 1020 i
+<         LT 1021
+<        INT 1022 0
+<       THEN 1024
+---
+>     ASSIGN  324
+>         ID  327 isdigit
+>     LPAREN  334
+>         ID  335 buffer
+>     RPAREN  341
+>  SEMICOLON  342
+>      WHILE  349
+>         ID  355 isdigit
+>     LPAREN  362
+>         ID  363 buffer
+>     RPAREN  369
+>         DO  378
+>     LPAREN  381
+>         ID  382 i
+>     ASSIGN  384
+>         ID  387 i
+>      TIMES  388
+>        INT  389 10
+>       PLUS  391
+>         ID  392 ord
+>     LPAREN  395
+>         ID  396 buffer
+>     RPAREN  402
+>      MINUS  403
+>         ID  404 ord
+>     LPAREN  407
+>     STRING  408 0
+>     RPAREN  411
+>  SEMICOLON  412
+>         ID  414 buffer
+>     ASSIGN  421
+>         ID  424 getchar
+>     LPAREN  431
+>     RPAREN  432
+>     RPAREN  433
+>  SEMICOLON  434
+>         ID  441 i
+>        END  444
+>       TYPE  450
+>         ID  455 list
+>         EQ  460
+>     LBRACE  462
+>         ID  463 first
+>      COLON  468
+>         ID  470 int
+>      COMMA  473
+>         ID  475 rest
+>      COLON  479
+>         ID  481 list
+>     RBRACE  485
+>   FUNCTION  489
+>         ID  498 readlist
+>     LPAREN  506
+>     RPAREN  507
+>      COLON  509
+>         ID  511 list
+>         EQ  516
+>        LET  522
+>        VAR  526
+>         ID  530 any
+>     ASSIGN  534
+>         ID  537 any
+>     LBRACE  540
+>         ID  541 any
+>         EQ  544
+>        INT  545 0
+>     RBRACE  546
+>        VAR  556
+>         ID  560 i
+>     ASSIGN  562
+>         ID  565 readint
+>     LPAREN  572
+>         ID  573 any
+>     RPAREN  576
+>         IN  583
+>         IF  586
+>         ID  589 any
+>        DOT  592
+>         ID  593 any
+>       THEN  606
+>         ID  611 list
+>     LBRACE  615
+>         ID  616 first
+>         EQ  621
+>         ID  622 i
+>      COMMA  623
+>         ID  624 rest
+>         EQ  628
+>         ID  629 readlist
+>     LPAREN  637
+>     RPAREN  638
+>     RBRACE  639
+>       ELSE  650
+>        NIL  655
+>        END  663
+>   FUNCTION  669
+>         ID  678 merge
+>     LPAREN  683
+>         ID  684 a
+>      COLON  685
+>         ID  687 list
+>      COMMA  691
+>         ID  693 b
+>      COLON  694
+>         ID  696 list
+>     RPAREN  700
+>      COLON  702
+>         ID  704 list
+>         EQ  709
+>         IF  714
+>         ID  717 a
+>         EQ  718
+>        NIL  719
+>       THEN  723
+>         ID  728 b
+>       ELSE  733
+>         IF  738
+>         ID  741 b
+>         EQ  742
+>        NIL  743
+>       THEN  747
+>         ID  752 a
+>       ELSE  757
+>         IF  762
+>         ID  765 a
+>        DOT  766
+>         ID  767 first
+>         LT  773
+>         ID  775 b
+>        DOT  776
+>         ID  777 first
+>       THEN  790
+>         ID  795 list
+>     LBRACE  799
+>         ID  800 first
+>         EQ  805
+>         ID  806 a
+>        DOT  807
+>         ID  808 first
+>      COMMA  813
+>         ID  814 rest
+>         EQ  818
+>         ID  819 merge
+>     LPAREN  824
+>         ID  825 a
+>        DOT  826
+>         ID  827 rest
+>      COMMA  831
+>         ID  832 b
+>     RPAREN  833
+>     RBRACE  834
+>       ELSE  842
+>         ID  847 list
+>     LBRACE  851
+>         ID  852 first
+>         EQ  857
+>         ID  858 b
+>        DOT  859
+>         ID  860 first
+>      COMMA  865
+>         ID  866 rest
+>         EQ  870
+>         ID  871 merge
+>     LPAREN  876
+>         ID  877 a
+>      COMMA  878
+>         ID  879 b
+>        DOT  880
+>         ID  881 rest
+>     RPAREN  885
+>     RBRACE  886
+>   FUNCTION  890
+>         ID  899 printint
+>     LPAREN  907
+>         ID  908 i
+>      COLON  909
+>         ID  911 int
+>     RPAREN  914
+>         EQ  916
+>        LET  920
+>   FUNCTION  924
+>         ID  933 f
+>     LPAREN  934
+>         ID  935 i
+>      COLON  936
+>         ID  937 int
+>     RPAREN  940
+>         EQ  942
+>         IF  944
+>         ID  947 i
+>         GT  948
+>        INT  949 0
+>       THEN  958
+>     LPAREN  963
+>         ID  964 f
+>     LPAREN  965
+>         ID  966 i
+>     DIVIDE  967
+>        INT  968 10
+>     RPAREN  970
+>  SEMICOLON  971
+>         ID  973 print
+>     LPAREN  978
+>         ID  979 chr
+>     LPAREN  982
+>         ID  983 i
+>      MINUS  984
+>         ID  985 i
+>     DIVIDE  986
+>        INT  987 10
+>      TIMES  989
+>        INT  990 10
+>       PLUS  992
+>         ID  993 ord
+>     LPAREN  996
+>     STRING  997 0
+>     RPAREN 1000
+>     RPAREN 1001
+>     RPAREN 1002
+>     RPAREN 1003
+>         IN 1008
+>         IF 1011
+>         ID 1014 i
+>         LT 1015
+>        INT 1016 0
+>       THEN 1018
+>     LPAREN 1023
+>         ID 1024 print
+316,318c317,323
+<         ID 1030 print
+<     LPAREN 1035
+<     STRING 1038 (null)
+---
+>     STRING 1030 -
+>     RPAREN 1033
+>  SEMICOLON 1034
+>         ID 1036 f
+>     LPAREN 1037
+>      MINUS 1038
+>         ID 1039 i
+320,358c325,362
+<  SEMICOLON 1041
+<         ID 1043 f
+<     LPAREN 1044
+<      MINUS 1045
+<         ID 1046 i
+<     RPAREN 1047
+<     RPAREN 1048
+<       ELSE 1056
+<         IF 1061
+<         ID 1064 i
+<         GT 1065
+<        INT 1066 0
+<       THEN 1068
+<         ID 1073 f
+<     LPAREN 1074
+<         ID 1075 i
+<     RPAREN 1076
+<       ELSE 1084
+<         ID 1089 print
+<     LPAREN 1094
+<     STRING 1097 (null)
+<     RPAREN 1099
+<        END 1103
+<   FUNCTION 1109
+<         ID 1118 printlist
+<     LPAREN 1127
+<         ID 1128 l
+<      COLON 1129
+<         ID 1131 list
+<     RPAREN 1135
+<         IF 1142
+<         ID 1145 l
+<        NIL 1147
+<       THEN 1151
+<         ID 1156 print
+<     LPAREN 1161
+<     STRING 1165 (null)
+<     RPAREN 1167
+<       ELSE 1172
+---
+>     RPAREN 1041
+>       ELSE 1049
+>         IF 1054
+>         ID 1057 i
+>         GT 1058
+>        INT 1059 0
+>       THEN 1061
+>         ID 1066 f
+>     LPAREN 1067
+>         ID 1068 i
+>     RPAREN 1069
+>       ELSE 1077
+>         ID 1082 print
+>     LPAREN 1087
+>     STRING 1088 0
+>     RPAREN 1091
+>        END 1095
+>   FUNCTION 1101
+>         ID 1110 printlist
+>     LPAREN 1119
+>         ID 1120 l
+>      COLON 1121
+>         ID 1123 list
+>     RPAREN 1127
+>         EQ 1129
+>         IF 1134
+>         ID 1137 l
+>         EQ 1138
+>        NIL 1139
+>       THEN 1143
+>         ID 1148 print
+>     LPAREN 1153
+>     STRING 1154 
+> 
+>     RPAREN 1158
+>       ELSE 1163
+>     LPAREN 1168
+>         ID 1169 printint
+360,386c364,391
+<         ID 1178 printint
+<     LPAREN 1186
+<         ID 1187 l
+<        DOT 1188
+<         ID 1189 first
+<     RPAREN 1194
+<  SEMICOLON 1195
+<         ID 1197 print
+<     LPAREN 1202
+<     STRING 1205 (null)
+<     RPAREN 1207
+<  SEMICOLON 1208
+<         ID 1210 printlist
+<     LPAREN 1219
+<         ID 1220 l
+<        DOT 1221
+<         ID 1222 rest
+<     RPAREN 1226
+<     RPAREN 1227
+<        VAR 1233
+<         ID 1237 list1
+<     ASSIGN 1243
+<         ID 1246 readlist
+<     LPAREN 1254
+<     RPAREN 1255
+<        VAR 1260
+<         ID 1264 list2
+---
+>         ID 1178 l
+>        DOT 1179
+>         ID 1180 first
+>     RPAREN 1185
+>  SEMICOLON 1186
+>         ID 1188 print
+>     LPAREN 1193
+>     STRING 1194  
+>     RPAREN 1197
+>  SEMICOLON 1198
+>         ID 1200 printlist
+>     LPAREN 1209
+>         ID 1210 l
+>        DOT 1211
+>         ID 1212 rest
+>     RPAREN 1216
+>     RPAREN 1217
+>        VAR 1223
+>         ID 1227 list1
+>     ASSIGN 1233
+>         ID 1236 readlist
+>     LPAREN 1244
+>     RPAREN 1245
+>        VAR 1250
+>         ID 1254 list2
+>     ASSIGN 1260
+>     LPAREN 1263
+>         ID 1264 buffer
+388,409c393,411
+<     LPAREN 1273
+<         ID 1274 buffer
+<     ASSIGN 1280
+<         ID 1282 getchar
+<     LPAREN 1289
+<     RPAREN 1290
+<  SEMICOLON 1291
+<         ID 1293 readlist
+<     LPAREN 1301
+<     RPAREN 1302
+<     RPAREN 1303
+<         IN 1337
+<         ID 1340 printlist
+<     LPAREN 1349
+<         ID 1350 merge
+<     LPAREN 1355
+<         ID 1356 list1
+<      COMMA 1361
+<         ID 1362 list2
+<     RPAREN 1367
+<     RPAREN 1368
+<        END 1370
+---
+>         ID 1272 getchar
+>     LPAREN 1279
+>     RPAREN 1280
+>  SEMICOLON 1281
+>         ID 1283 readlist
+>     LPAREN 1291
+>     RPAREN 1292
+>     RPAREN 1293
+>         IN 1327
+>         ID 1330 printlist
+>     LPAREN 1339
+>         ID 1340 merge
+>     LPAREN 1345
+>         ID 1346 list1
+>      COMMA 1351
+>         ID 1352 list2
+>     RPAREN 1357
+>     RPAREN 1358
+>        END 1360
+Error: Output mismatch
+LAB2 SCORE: 0
+make: *** [Makefile:27: gradelab2] Error 1

@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 /* locals hide globals */
 let
 	var a:=0
@@ -7,13 +6,3 @@ let
 in
  g(2)
 end
-=======
-/* locals hide globals */
-let
-	var a:=0
-
-	function g(a:int):int = a 
-in
- g(2)
-end
->>>>>>> lab1

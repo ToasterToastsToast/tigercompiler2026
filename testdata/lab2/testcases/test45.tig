@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 /* error: initializing nil expressions not constrained by record type */
 let 
 	type rectype = {name:string, id:int}
@@ -7,13 +6,3 @@ let
 in
 	a
 end
-=======
-/* error: initializing nil expressions not constrained by record type */
-let 
-	type rectype = {name:string, id:int}
-
-	var a:= nil
-in
-	a
-end
->>>>>>> lab1

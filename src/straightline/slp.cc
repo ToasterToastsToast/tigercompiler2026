@@ -1,18 +1,19 @@
 #include "straightline/slp.h"
 
+#include <algorithm>
 #include <iostream>
-
 namespace A {
 int A::CompoundStm::MaxArgs() const {
   // TODO: put your code here (lab1).
-  int num1 = stm1->MaxArgs();
-  int num2 = stm2->MaxArgs();
-  return num1 > num2 ? num1 : num2;
+  return (stm1->MaxArgs() > stm2->MaxArgs()) ? stm1->MaxArgs()
+                                             : stm2->MaxArgs();
 }
 
 Table *A::CompoundStm::Interp(Table *t) const {
   // TODO: put your code here (lab1).
-  return stm2->Interp(stm1->Interp(t));
+  Table *t1 = stm1->Interp(t);
+  Table *t2 = stm2->Interp(t1);
+  return t2;
 }
 
 int A::AssignStm::MaxArgs() const {
@@ -22,20 +23,21 @@ int A::AssignStm::MaxArgs() const {
 
 Table *A::AssignStm::Interp(Table *t) const {
   // TODO: put your code here (lab1).
-  IntAndTable *expValue = exp->InterpExp(t);
-  return expValue->t->Update(id, expValue->i);
+  IntAndTable *res = exp->InterpExp(t);
+  Table *t1 = res->t->Update(id, res->i);
+  return t1;
 }
 
 int A::PrintStm::MaxArgs() const {
   // TODO: put your code here (lab1).
-  int num1 = exps->NumExps();
-  int num2 = exps->MaxArgs();
-  return num1 > num2 ? num1 : num2;
+  return (exps->NumExps() > exps->MaxArgs()) ? exps->NumExps()
+                                             : exps->MaxArgs();
 }
 
 Table *A::PrintStm::Interp(Table *t) const {
   // TODO: put your code here (lab1).
-  return exps->Interp(t)->t;
+  IntAndTable *res = exps->Interp(t);
+  return res->t;
 }
 
 int IdExp::MaxArgs() const {

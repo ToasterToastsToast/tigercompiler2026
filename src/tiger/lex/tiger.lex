@@ -131,8 +131,4 @@ id {letter}[a-zA-Z0-9_]*
 \n {adjust(); errormsg_->Newline();}
 
  /* illegal input */
-<<<<<<< HEAD
 . {adjust(); errormsg_->Error(errormsg_->tok_pos_, "illegal token");}
-=======
-. {adjust(); errormsg_->Error(errormsg_->tok_pos_, "illegal token");}
->>>>>>> lab2
